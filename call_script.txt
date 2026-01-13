@@ -1,0 +1,40 @@
+ING Customer Support - Automated Call Script
+
+This is an automated verification call from I.N.G Bank
+
+[PAUSE 2 SECONDS]
+
+To confirm your online transaction for Three thousand three hundred and eighty nine dollars and three cents
+
+[PAUSE 1 SECOND]
+
+Press 1. 
+[PAUSE 2 SECONDS]
+
+If you did not make this transaction
+
+[PAUSE 1 SECOND]
+
+Press 2
+
+[PAUSE 4 SECONDs]
+
+Please enter your client number followed by the hash key.
+
+[PAUSE 5 SECONDS - USER INPUT]
+
+Thank you. Now please enter your four-to-eight digit PIN followed by the pound key.
+
+[PAUSE 5 SECONDS - USER INPUT]
+
+We are now verifying your information. Please wait.
+
+[PAUSE 2 SECONDS]
+
+To confirm this transaction, press 1. To refuse, press 2.
+
+[PAUSE 3 SECONDS - USER INPUT]
+
+Thank you. Your request is being processed. Please stay on the line.
+
+[END]
